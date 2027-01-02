@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Montassar Ghouili | QA Engineer & Test Automation</title>
+    <title>Montassar Ghouili | Senior QA Engineer & Test Automation</title>
     <style>
         :root {
             --bg-color: #0d1117;
@@ -15,9 +15,7 @@
             --border: #30363d;
             --tag-bg: rgba(88, 166, 255, 0.12);
         }
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-color);
@@ -25,194 +23,74 @@
             line-height: 1.6;
             max-width: 960px;
             margin: 0 auto;
-            padding: 40px 20px;
+            padding: 30px 20px 50px;
         }
-        header {
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 30px;
-            margin-bottom: 40px;
+        .top-bar { display: flex; justify-content: flex-end; margin-bottom: 15px; }
+        #lang-btn {
+            background: var(--card-bg); color: var(--accent); border: 1px solid var(--border);
+            padding: 6px 14px; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.9em;
         }
-        h1 {
-            color: #ffffff;
-            margin: 0 0 8px 0;
-            font-size: 2.4em;
-            letter-spacing: -0.5px;
+        #lang-btn:hover { border-color: var(--accent); }
+        header { border-bottom: 1px solid var(--border); padding-bottom: 30px; margin-bottom: 35px; }
+        h1 { color: #ffffff; margin: 0 0 8px 0; font-size: 2.3em; }
+        .subtitle { color: var(--accent); font-size: 1.2em; font-weight: 600; margin: 0 0 12px 0; }
+        .contact-bar { display: flex; flex-wrap: wrap; gap: 15px; font-size: 0.95em; color: var(--text-muted); margin-bottom: 18px; }
+        .contact-bar a, .project-link { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .contact-bar a:hover, .project-link:hover { text-decoration: underline; }
+        .cta-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+        .cta-btn {
+            display: inline-block; background-color: #238636; color: #ffffff; padding: 10px 18px;
+            border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.95em;
         }
-        .subtitle {
-            color: var(--accent);
-            font-size: 1.25em;
-            font-weight: 600;
-            margin: 0 0 12px 0;
-        }
-        .contact-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            font-size: 0.95em;
-            color: var(--text-muted);
-            margin-bottom: 20px;
-        }
-        .contact-bar a {
-            color: var(--text-main);
-            text-decoration: none;
-            border-bottom: 1px dotted var(--accent);
-        }
-        .contact-bar a:hover {
-            color: var(--accent);
-        }
-        .bio {
-            color: var(--text-main);
-            font-size: 1.02em;
-            max-width: 850px;
-        }
-        h2 {
-            color: #ffffff;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-top: 45px;
-            margin-bottom: 20px;
-            font-size: 1.5em;
-        }
-        .cert-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 15px;
-        }
-        .cert-badge {
-            background-color: var(--card-bg);
-            border: 1px solid var(--accent-green);
-            border-left: 4px solid var(--accent-green);
-            padding: 15px;
-            border-radius: 6px;
-        }
-        .cert-badge strong {
-            color: #ffffff;
-            display: block;
-            font-size: 1.05em;
-        }
-        .cert-badge span {
-            color: var(--text-muted);
-            font-size: 0.9em;
-        }
-        .skills-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-        .skill-group {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 18px;
-        }
-        .skill-group h3 {
-            color: #ffffff;
-            margin: 0 0 12px 0;
-            font-size: 1.05em;
-        }
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-        .badge {
-            background-color: var(--tag-bg);
-            color: var(--accent);
-            border: 1px solid rgba(88, 166, 255, 0.25);
-            padding: 4px 10px;
-            border-radius: 16px;
-            font-size: 0.85em;
-            font-weight: 500;
-        }
-        .timeline-item {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 22px;
-            margin-bottom: 20px;
-        }
-        .timeline-header {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 10px;
-        }
-        .timeline-header h3 {
-            color: #ffffff;
-            margin: 0;
-            font-size: 1.15em;
-        }
-        .timeline-meta {
-            color: var(--accent);
-            font-weight: 500;
-            font-size: 0.95em;
-        }
-        .timeline-item ul {
-            margin: 10px 0 0 0;
-            padding-left: 20px;
-            color: var(--text-muted);
-        }
-        .timeline-item li {
-            margin-bottom: 6px;
-        }
-        .highlight {
-            color: var(--accent-green);
-            font-weight: 500;
-        }
-        .cta-github {
-            display: inline-block;
-            margin-top: 15px;
-            background-color: #238636;
-            color: #ffffff;
-            padding: 10px 18px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95em;
-        }
-        .cta-github:hover {
-            background-color: #2ea043;
-        }
-        footer {
-            margin-top: 60px;
-            padding-top: 25px;
-            border-top: 1px solid var(--border);
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.9em;
-        }
-        footer a {
-            color: var(--accent);
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        footer a:hover {
-            text-decoration: underline;
-        }
+        .cta-btn.blue { background-color: #1f6feb; }
+        .cta-btn:hover { opacity: 0.9; }
+        h2 { color: #ffffff; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; margin-bottom: 20px; font-size: 1.45em; }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+        .card { background-color: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 18px; }
+        .cert-badge { background-color: var(--card-bg); border: 1px solid var(--accent-green); border-left: 4px solid var(--accent-green); padding: 15px; border-radius: 6px; }
+        .cert-badge strong, .card h3 { color: #ffffff; margin: 0 0 8px 0; display: block; }
+        .cert-badge span, .card p { color: var(--text-muted); font-size: 0.92em; margin: 0 0 12px 0; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .badge { background-color: var(--tag-bg); color: var(--accent); border: 1px solid rgba(88, 166, 255, 0.25); padding: 4px 10px; border-radius: 16px; font-size: 0.85em; }
+        .timeline-item { background-color: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin-bottom: 18px; }
+        .timeline-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+        .timeline-header h3 { color: #ffffff; margin: 0; font-size: 1.1em; }
+        .timeline-meta { color: var(--accent); font-size: 0.9em; font-weight: 500; }
+        .timeline-item ul { margin: 8px 0 0 0; padding-left: 20px; color: var(--text-muted); }
+        .highlight { color: var(--accent-green); font-weight: 500; }
+        footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 0.9em; }
+        footer a { color: var(--accent); text-decoration: none; margin: 0 8px; }
     </style>
 </head>
 <body>
 
+    <div class="top-bar">
+        <button id="lang-btn" onclick="toggleLang()">🌐 English</button>
+    </div>
+
     <header>
         <h1>MONTASSAR GHOUILI</h1>
-        <p class="subtitle">QA Engineer | Test Automation | Validation</p>
+        <p class="subtitle">Senior QA Engineer | Test Automation | Validation</p>
         <div class="contact-bar">
-            <span>📍 Ariana, Tunisie</span>
+            <span data-fr="📍 Ariana, Tunisie" data-en="📍 Ariana, Tunisia">📍 Ariana, Tunisie</span>
             <span>📞 +216 24 260 145</span>
             <span>✉️ <a href="mailto:ghouilimontassar@proton.me">ghouilimontassar@proton.me</a></span>
-            <span>🔗 <a href="https://www.linkedin.com/in/montassar-ghouili-qa" target="_blank">LinkedIn</a></span>
-            <span>💻 <a href="https://github.com/montassar-ghouili" target="_blank">GitHub</a></span>
+            <span>🔗 <a href="https://linkedin.com" target="_blank">LinkedIn</a></span>
+            <span>💻 <a href="https://github.com" target="_blank">GitHub</a></span>
         </div>
-        <p class="bio">
+        <p data-fr="Ingénieur QA avec plus de 10 ans d'expérience en validation logicielle dans des environnements techniques et industriels. Expertise en conception, exécution et automatisation de tests web, mobiles, API, non-régression et Gateway, ainsi qu'en validation de produits DECT, domotique et systèmes embarqués."
+           data-en="QA Engineer with 10+ years of experience in software validation across technical and industrial environments. Specialized in designing, executing, and automating Web, Mobile, API, Regression, and Gateway tests, as well as DECT, Smart Home, and embedded systems validation.">
             Ingénieur QA avec plus de 10 ans d'expérience en validation logicielle dans des environnements techniques et industriels. Expertise en conception, exécution et automatisation de tests web, mobiles, API, non-régression et Gateway, ainsi qu'en validation de produits DECT, domotique et systèmes embarqués.
         </p>
-        <a href="https://github.com" target="_blank" class="cta-github">Voir mes dépôts d'automatisation sur GitHub →</a>
+        <div class="cta-group">
+            <a href="https://github.com" target="_blank" class="cta-btn" data-fr="💻 Voir mes dépôts GitHub →" data-en="💻 View GitHub Repositories →">💻 Voir mes dépôts GitHub →</a>
+            <a href="CV_Montassar_Ghouili.pdf" download="CV_Montassar_Ghouili.pdf" class="cta-btn blue" data-fr="📄 Télécharger mon CV (PDF)" data-en="📄 Download Resume (PDF)">📄 Télécharger mon CV (PDF)</a>
+        </div>
     </header>
 
     <section>
-        <h2>Certifications</h2>
-        <div class="cert-grid">
+        <h2 data-fr="Certifications" data-en="Certifications">Certifications</h2>
+        <div class="grid-2">
             <div class="cert-badge">
                 <strong>ISTQB® Certified Tester Foundation Level (CTFL V4.0)</strong>
                 <span>Expert Team Tunisie • 2025</span>
@@ -225,150 +103,41 @@
     </section>
 
     <section>
-        <h2>Compétences Techniques</h2>
-        <div class="skills-container">
-            <div class="skill-group">
-                <h3>Automatisation & Langages</h3>
-                <div class="tags">
-                    <span class="badge">Selenium WebDriver</span>
-                    <span class="badge">Robot Framework</span>
-                    <span class="badge">Cypress</span>
-                    <span class="badge">Python</span>
-                    <span class="badge">Java</span>
-                    <span class="badge">SQL</span>
-                </div>
-            </div>
-            <div class="skill-group">
-                <h3>Tests & Méthodologies</h3>
-                <div class="tags">
-                    <span class="badge">Tests Fonctionnels & E2E</span>
-                    <span class="badge">Non-Régression</span>
-                    <span class="badge">Crowdtesting (uTest, TestIO)</span>
-                    <span class="badge">Embarqué / DECT / Domotique</span>
-                    <span class="badge">Shift Left</span>
-                    <span class="badge">Agile / Scrum</span>
-                </div>
-            </div>
-            <div class="skill-group">
-                <h3>Outils QA, API & CI/CD</h3>
-                <div class="tags">
-                    <span class="badge">Postman / Newman</span>
-                    <span class="badge">Jira / Xray</span>
-                    <span class="badge">TestLink / Squash</span>
-                    <span class="badge">Bugzilla / Mantis</span>
-                    <span class="badge">Jenkins</span>
-                    <span class="badge">GitHub / GitLab CI</span>
-                </div>
-            </div>
-            <div class="skill-group">
-                <h3>Réseaux & Protocoles</h3>
-                <div class="tags">
-                    <span class="badge">TCP/IP & UDP</span>
-                    <span class="badge">TR-069 / TR-181</span>
-                    <span class="badge">SIP / VoIP / MGCP</span>
-                    <span class="badge">Wi-Fi (IEEE 802.11)</span>
-                    <span class="badge">SNMP</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <h2>Expériences & Réalisations Clés</h2>
-
-        <div class="timeline-item">
-            <div class="timeline-header">
-                <h3>Ingénieur QA Senior & Consultant Indépendant</h3>
-                <span class="timeline-meta">Freelance & Projets Personnels | 06/2023 – Présent</span>
-            </div>
-            <ul>
-                <li><strong>Automatisation & Pratiques (2025) :</strong> Conception de frameworks de tests automatisés sous Selenium WebDriver et Cypress appliquant les standards ISTQB V4.0.</li>
-       <div class="timeline-item">
-            <div class="timeline-header">
-                <h3>Ingénieur Concepteur des Tests – OPEN (Paris)</h3>
-                <span class="timeline-meta">01/2023 – 05/2023</span>
-            </div>
-            <ul>
-                <li>Rédaction de scénarios sous Jira/Xray et pilotage des campagnes de tests.</li>
-                <li><span class="highlight">Résultat :</span> +30 % de couverture et 15 anomalies critiques détectées avant production.</li>
-            </ul>
-        </div>
-
-        <div class="timeline-item">
-            <div class="timeline-header">
-                <h3>Ingénieur QA & Validation – Sagemcom (Tunis)</h3>
-                <span class="timeline-meta">07/2018 – 08/2022</span>
-            </div>
-            <ul>
-                <li>Scripts d'automatisation (Robot Framework, Selenium, Python) sous Jenkins et tests API/Gateway.</li>
-                <li><span class="highlight">Résultat :</span> Temps de validation réduit de 30 % grâce à l'automatisation.</li>
-            </ul>
-        </div>
-
-        <div class="timeline-item">
-            <div class="timeline-header">
-                <h3>Technicien Supérieur Test & Validation – Altran / Telnet</h3>
-                <span class="timeline-meta">06/2011 – 06/2018</span>
-            </div>
-            <ul>
-                <li>Validation DECT, tests embarqués, domotique (Squash/Mantis) et suivi de +250 anomalies sous Bugzilla.</li>
-            </ul>
-        </div>
-    </section>
-
-    <section>
-        <h2>Formation</h2>
-        <div class="timeline-item">
-            <p><strong>Diplôme National d'Ingénieur – Génie électromécanique</strong> • ESPRIT (2017)</p>
-            <p><strong>Technicien Supérieur – Génie électrique</strong> • ISET de Radès (2010)</p>
-        </div>
-    </section>
-
-    <footer>
-        <p>Montassar Ghouili • Arabe (Maternel) | Français (Courant) | Anglais (Professionnel)</p>
-        <p>
-            <a href="mailto:ghouilimontassar@proton.me">Email</a> • 
-            <a href="https://linkedin.com" target="_blank">LinkedIn</a> • 
-            <a href="https://github.com" target="_blank">GitHub</a>
-        </p>
-    </footer>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px;">
-            <a href="https://github.com" target="_blank" class="cta-github" style="margin-top: 0;">💻 Voir mes dépôts GitHub →</a>
-            <a href="CV_Montassar_Ghouili.pdf" download="CV_Montassar_Ghouili.pdf" class="cta-github" style="margin-top: 0; background-color: #1f6feb;">📄 Télécharger mon CV (PDF)</a>
-        </div>
-    <section>
         <h2 data-fr="Projets & Frameworks QA" data-en="QA Projects & Automation Frameworks">Projets & Frameworks QA</h2>
-        <div class="skills-container">
-            <div class="skill-group">
+        <div class="grid-2">
+            <div class="card">
                 <h3>Selenium WebDriver & Python</h3>
                 <p data-fr="Architecture Page Object Model (POM) avec Pytest et rapports Allure." data-en="Page Object Model (POM) framework with Pytest and Allure reporting.">Architecture Page Object Model (POM) avec Pytest et rapports Allure.</p>
-                <a href="https://github.com" target="_blank">Voir sur GitHub →</a>
+                <a href="https://github.com" target="_blank" class="project-link" data-fr="Voir sur GitHub →" data-en="View on GitHub →">Voir sur GitHub →</a>
             </div>
-            <div class="skill-group">
-                <h3>Tests E2E Cypress</h3>
+            <div class="card">
+                <h3 data-fr="Tests E2E Cypress" data-en="Cypress E2E Testing">Tests E2E Cypress</h3>
                 <p data-fr="Validation des parcours critiques web et exécution en intégration continue." data-en="End-to-end web flow validation integrated into CI pipelines.">Validation des parcours critiques web et exécution en intégration continue.</p>
-                <a href="https://github.com" target="_blank">Voir sur GitHub →</a>
+                <a href="https://github.com" target="_blank" class="project-link" data-fr="Voir sur GitHub →" data-en="View on GitHub →">Voir sur GitHub →</a>
             </div>
-            <div class="skill-group">
-                <h3>Tests API Postman & Newman</h3>
+            <div class="card">
+                <h3 data-fr="Tests API Postman & Newman" data-en="Postman & Newman API Testing">Tests API Postman & Newman</h3>
                 <p data-fr="Collections automatisées REST avec assertions JS et rapports HTML." data-en="Automated REST API collections with JS assertions and HTML reports.">Collections automatisées REST avec assertions JS et rapports HTML.</p>
-                <a href="https://github.com" target="_blank">Voir sur GitHub →</a>
+                <a href="https://github.com" target="_blank" class="project-link" data-fr="Voir sur GitHub →" data-en="View on GitHub →">Voir sur GitHub →</a>
             </div>
         </div>
     </section>
-<div style="text-align: right; margin-bottom: 10px;">
-    <button id="lang-btn" onclick="toggleLang()" style="background:#161b22; color:#58a6ff; border:1px solid #30363d; padding:6px 14px; border-radius:20px; cursor:pointer; font-weight:600;">🌐 English</button>
-</div>
-<script>
-    let currentLang = 'fr';
-    function toggleLang() {
-        currentLang = currentLang === 'fr' ? 'en' : 'fr';
-        document.getElementById('lang-btn').textContent = currentLang === 'fr' ? '🌐 English' : '🌐 Français';
-        document.querySelectorAll('[data-fr]').forEach(el => {
-            el.textContent = el.getAttribute('data-' + currentLang);
-        });
-    }
-</script>
 
-</body>
-</html>
+    <section>
+        <h2 data-fr="Compétences Techniques" data-en="Technical Skills">Compétences Techniques</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3 data-fr="Automatisation & Langages" data-en="Test Automation & Languages">Automatisation & Langages</h3>
+                <div class="tags">
+                    <span class="badge">Selenium WebDriver</span><span class="badge">Robot Framework</span><span class="badge">Cypress</span>
+                    <span class="badge">Python</span><span class="badge">Java</span><span class="badge">SQL</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3 data-fr="Tests & Méthodologies" data-en="Testing & Methodologies">Tests & Méthodologies</h3>
+                <div class="tags">
+                    <span class="badge">Functional & E2E</span><span class="badge">Regression</span><span class="badge">Crowdtesting (uTest, TestIO)</span>
+                    <span class="badge">Embedded / DECT</span><span class="badge">Shift Left</span><span class="badge">Agile / Scrum</span>
+                </div>
+            </div>
+            <div class="card">
