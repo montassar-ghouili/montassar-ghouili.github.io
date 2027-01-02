@@ -336,5 +336,39 @@
             <a href="https://github.com" target="_blank" class="cta-github" style="margin-top: 0;">💻 Voir mes dépôts GitHub →</a>
             <a href="CV_Montassar_Ghouili.pdf" download="CV_Montassar_Ghouili.pdf" class="cta-github" style="margin-top: 0; background-color: #1f6feb;">📄 Télécharger mon CV (PDF)</a>
         </div>
+    <section>
+        <h2 data-fr="Projets & Frameworks QA" data-en="QA Projects & Automation Frameworks">Projets & Frameworks QA</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Selenium WebDriver & Python</h3>
+                <p data-fr="Architecture Page Object Model (POM) avec Pytest et rapports Allure." data-en="Page Object Model (POM) framework with Pytest and Allure reporting.">Architecture Page Object Model (POM) avec Pytest et rapports Allure.</p>
+                <a href="https://github.com" target="_blank">Voir sur GitHub →</a>
+            </div>
+            <div class="skill-group">
+                <h3>Tests E2E Cypress</h3>
+                <p data-fr="Validation des parcours critiques web et exécution en intégration continue." data-en="End-to-end web flow validation integrated into CI pipelines.">Validation des parcours critiques web et exécution en intégration continue.</p>
+                <a href="https://github.com" target="_blank">Voir sur GitHub →</a>
+            </div>
+            <div class="skill-group">
+                <h3>Tests API Postman & Newman</h3>
+                <p data-fr="Collections automatisées REST avec assertions JS et rapports HTML." data-en="Automated REST API collections with JS assertions and HTML reports.">Collections automatisées REST avec assertions JS et rapports HTML.</p>
+                <a href="https://github.com" target="_blank">Voir sur GitHub →</a>
+            </div>
+        </div>
+    </section>
+<div style="text-align: right; margin-bottom: 10px;">
+    <button id="lang-btn" onclick="toggleLang()" style="background:#161b22; color:#58a6ff; border:1px solid #30363d; padding:6px 14px; border-radius:20px; cursor:pointer; font-weight:600;">🌐 English</button>
+</div>
+<script>
+    let currentLang = 'fr';
+    function toggleLang() {
+        currentLang = currentLang === 'fr' ? 'en' : 'fr';
+        document.getElementById('lang-btn').textContent = currentLang === 'fr' ? '🌐 English' : '🌐 Français';
+        document.querySelectorAll('[data-fr]').forEach(el => {
+            el.textContent = el.getAttribute('data-' + currentLang);
+        });
+    }
+</script>
+
 </body>
 </html>
